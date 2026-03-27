@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c52pbgjhvqon"]
+
+[ext_resource type="FontFile" uid="uid://bpaegc6lsovqt" path="res://assets/Fonts/CC Wild Words Roman.ttf" id="1_dvsve"]
+[ext_resource type="Script" uid="uid://crbtmxv54nidf" path="res://scenes/label.gd" id="1_l53ja"]
+
+[node name="Life Counter" type="MarginContainer" unique_id=164948830]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="." unique_id=762713067]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_dvsve")
+theme_override_font_sizes/font_size = 32
+script = ExtResource("1_l53ja")

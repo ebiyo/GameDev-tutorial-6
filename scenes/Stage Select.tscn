@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://sgg4t0xa1jkp"]
+
+[ext_resource type="FontFile" uid="uid://bpaegc6lsovqt" path="res://assets/Fonts/CC Wild Words Roman.ttf" id="1_t45jt"]
+[ext_resource type="Script" uid="uid://cxhnanlcs270n" path="res://scenes/link_button.gd" id="2_u661c"]
+
+[node name="Stage Select" type="ColorRect" unique_id=765634971]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.7294118, 0.78431374, 0.7882353, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=933018652]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+theme_override_constants/separation = 60
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1403940967]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.16866674, 0.46, 1)
+theme_override_fonts/font = ExtResource("1_t45jt")
+theme_override_font_sizes/font_size = 64
+text = "Choose Stage"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="VBoxContainer" unique_id=2033750330]
+layout_mode = 2
+
+[node name="VBoxContainer" type="HBoxContainer" parent="VBoxContainer/CenterContainer" unique_id=308612832]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="LinkButton" type="LinkButton" parent="VBoxContainer/CenterContainer/VBoxContainer" unique_id=264715584]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.78, 0.78, 0.78, 1)
+theme_override_fonts/font = ExtResource("1_t45jt")
+theme_override_font_sizes/font_size = 32
+text = "Level 1"
+script = ExtResource("2_u661c")
+scene_to_load = "Level 1"
+
+[node name="LinkButton2" type="LinkButton" parent="VBoxContainer/CenterContainer/VBoxContainer" unique_id=2028451124]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.78039217, 0.78039217, 0.78039217, 1)
+theme_override_fonts/font = ExtResource("1_t45jt")
+theme_override_font_sizes/font_size = 32
+text = "Level 2"
+script = ExtResource("2_u661c")
+scene_to_load = "Level 2"
+
+[connection signal="pressed" from="VBoxContainer/CenterContainer/VBoxContainer/LinkButton" to="VBoxContainer/CenterContainer/VBoxContainer/LinkButton" method="_on_New_Game_pressed"]
+[connection signal="pressed" from="VBoxContainer/CenterContainer/VBoxContainer/LinkButton2" to="VBoxContainer/CenterContainer/VBoxContainer/LinkButton2" method="_on_New_Game_pressed"]

@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://di26q00bqfxq4"]
+
+[ext_resource type="FontFile" uid="uid://bpaegc6lsovqt" path="res://assets/Fonts/CC Wild Words Roman.ttf" id="1_vlb8f"]
+[ext_resource type="Script" uid="uid://cxhnanlcs270n" path="res://scenes/link_button.gd" id="2_8vl1a"]
+
+[node name="Game Over" type="ColorRect" unique_id=321731836]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.7294118, 0.21568628, 0.1764706, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1057386631]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1760855862]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_vlb8f")
+theme_override_font_sizes/font_size = 128
+text = "Game Over 😢"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="VBoxContainer" unique_id=1205709081]
+layout_mode = 2
+
+[node name="LinkButton" type="LinkButton" parent="VBoxContainer/CenterContainer" unique_id=2141459218]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.78, 0.78, 0.78, 1)
+theme_override_fonts/font = ExtResource("1_vlb8f")
+theme_override_font_sizes/font_size = 32
+text = "Main Menu"
+script = ExtResource("2_8vl1a")
+scene_to_load = "MainMenu"
+
+[connection signal="pressed" from="VBoxContainer/CenterContainer/LinkButton" to="VBoxContainer/CenterContainer/LinkButton" method="_on_New_Game_pressed"]
